@@ -1,0 +1,44 @@
+.language-selector {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.language-label {
+  color: #8B0000;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.language-select {
+  padding: 0.5rem 1rem;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  transition: border-color 0.3s;
+  min-width: 200px;
+}
+
+.language-select:focus {
+  outline: none;
+  border-color: #8B0000;
+}
+
+@media (max-width: 768px) {
+  .language-selector {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .language-select {
+    width: 100%;
+  }
+}
+

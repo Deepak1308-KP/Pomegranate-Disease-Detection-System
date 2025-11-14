@@ -1,0 +1,146 @@
+.image-upload {
+  width: 100%;
+}
+
+.upload-area {
+  border: 2px dashed #8B0000;
+  border-radius: 10px;
+  padding: 3rem;
+  text-align: center;
+  background-color: #f8f9fa;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  background-color: #e9ecef;
+  border-color: #A52A2A;
+}
+
+.upload-area.drag-active {
+  background-color: #e3f2fd;
+  border-color: #8B0000;
+  border-style: solid;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.upload-icon {
+  font-size: 3rem;
+}
+
+.upload-text {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 0;
+}
+
+.upload-hint {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
+}
+
+.upload-button {
+  background-color: #8B0000;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+  margin-top: 0.5rem;
+}
+
+.upload-button:hover {
+  background-color: #A52A2A;
+}
+
+.upload-area.validating {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.upload-error {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fee;
+  border: 1px solid #fcc;
+  border-radius: 5px;
+  color: #c33;
+  text-align: center;
+}
+
+.upload-error p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.progress-bar-container {
+  width: 100%;
+  max-width: 300px;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #8B0000, #A52A2A);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.progress-bar.validating-bar {
+  animation: validating 1s ease-in-out infinite;
+  width: 70% !important;
+}
+
+@keyframes validating {
+  0%, 100% {
+    transform: translateX(0);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateX(10px);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@media (max-width: 768px) {
+  .upload-area {
+    padding: 2rem 1rem;
+  }
+  
+  .upload-icon {
+    font-size: 2rem;
+  }
+  
+  .upload-text {
+    font-size: 1rem;
+  }
+}
+
+
